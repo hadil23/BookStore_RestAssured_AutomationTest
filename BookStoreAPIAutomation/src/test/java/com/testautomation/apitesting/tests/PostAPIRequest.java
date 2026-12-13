@@ -2,18 +2,19 @@ package com.testautomation.apitesting.tests;
 
 import org.testng.annotations.Test;
 
+import com.testautomation.apitesting.utils.BaseTest;
+
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 
 import org.hamcrest.Matchers;
 import org.json.JSONObject;
 
-public class PostAPIRequest {
+public class PostAPIRequest extends BaseTest {
 
 	@Test
 	public void createBooking() {
 		
-		RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
 		
 		// Implement the logic to create a booking using a POST request
 		// We will use RestAssured to send a POST request with the necessary payload and validate the response
