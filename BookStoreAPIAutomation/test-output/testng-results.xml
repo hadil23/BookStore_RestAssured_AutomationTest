@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-13T10:58:21 WAT" name="Default suite" finished-at="2026-12-13T10:58:23 WAT" duration-ms="2424">
+  <suite started-at="2026-12-13T22:00:16 WAT" name="Default suite" finished-at="2026-12-13T22:00:19 WAT" duration-ms="3131">
     <groups>
     </groups>
-    <test started-at="2026-12-13T10:58:21 WAT" name="Default test" finished-at="2026-12-13T10:58:23 WAT" duration-ms="2424">
+    <test started-at="2026-12-13T22:00:16 WAT" name="Default test" finished-at="2026-12-13T22:00:19 WAT" duration-ms="3131">
       <class name="com.testautomation.apitesting.tests.PostAPIRequest">
-        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequest@397fbdb]" started-at="2026-12-13T10:58:21 WAT" name="BeforeMethod" finished-at="2026-12-13T10:58:21 WAT" duration-ms="307" status="PASS">
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequest@2d3379b4]" started-at="2026-12-13T22:00:16 WAT" name="BeforeMethod" finished-at="2026-12-13T22:00:17 WAT" duration-ms="313" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- BeforeMethod -->
-        <test-method signature="createBooking()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequest@397fbdb]" started-at="2026-12-13T10:58:21 WAT" name="createBooking" finished-at="2026-12-13T10:58:23 WAT" duration-ms="2081" status="PASS">
+        <test-method signature="createBooking()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequest@2d3379b4]" started-at="2026-12-13T22:00:17 WAT" name="createBooking" finished-at="2026-12-13T22:00:19 WAT" duration-ms="2779" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createBooking -->
