@@ -53,6 +53,13 @@
     <version>1.0.2</version>
 </dependency>
 
+<!-- Source: https://mvnrepository.com/artifact/io.rest-assured/json-schema-validator -->
+  <dependency>
+    <groupId>io.rest-assured</groupId>
+    <artifactId>json-schema-validator</artifactId>
+    <version>7.0.0-RC1</version>
+  </dependency>
+
     <!-- Objets Java <-> JSON -->
     <dependency>
       <groupId>com.google.code.gson</groupId>
