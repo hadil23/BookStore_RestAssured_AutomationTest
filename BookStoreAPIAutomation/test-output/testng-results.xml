@@ -2,16 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-14T10:57:44 WAT" name="Default suite" finished-at="2026-12-14T10:57:49 WAT" duration-ms="4898">
+  <suite started-at="2026-12-14T12:41:49 WAT" name="Default suite" finished-at="2026-12-14T12:41:52 WAT" duration-ms="3375">
     <groups>
     </groups>
-    <test started-at="2026-12-14T10:57:44 WAT" name="Default test" finished-at="2026-12-14T10:57:49 WAT" duration-ms="4898">
-      <class name="com.testautomation.apitesting.tests.PostAPIRequestUsingFile">
-        <test-method signature="createBookingUsingFile()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequestUsingFile@3e694b3f]" started-at="2026-12-14T10:57:44 WAT" name="createBookingUsingFile" finished-at="2026-12-14T10:57:49 WAT" duration-ms="4844" status="PASS">
+    <test started-at="2026-12-14T12:41:49 WAT" name="Default test" finished-at="2026-12-14T12:41:52 WAT" duration-ms="3375">
+      <class name="com.testautomation.apitesting.tests.PostAPIRequestUsingPojos">
+        <test-method is-config="true" signature="BeforeMethod()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequestUsingPojos@2b71e916]" started-at="2026-12-14T12:41:49 WAT" name="BeforeMethod" finished-at="2026-12-14T12:41:49 WAT" duration-ms="408" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createBookingUsingFile -->
-      </class> <!-- com.testautomation.apitesting.tests.PostAPIRequestUsingFile -->
+        </test-method> <!-- BeforeMethod -->
+        <test-method signature="createBookingUsingPojos()[pri:0, instance:com.testautomation.apitesting.tests.PostAPIRequestUsingPojos@2b71e916]" started-at="2026-12-14T12:41:49 WAT" name="createBookingUsingPojos" finished-at="2026-12-14T12:41:52 WAT" duration-ms="2919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createBookingUsingPojos -->
+      </class> <!-- com.testautomation.apitesting.tests.PostAPIRequestUsingPojos -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
