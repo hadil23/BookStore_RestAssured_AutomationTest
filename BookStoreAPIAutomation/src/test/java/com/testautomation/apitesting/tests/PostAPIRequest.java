@@ -9,9 +9,6 @@ import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
-import java.nio.file.Files;
-import java.nio.file.Path;
-
 import org.hamcrest.Matchers;
 import org.json.JSONObject;
 import com.github.javafaker.Faker;
@@ -19,7 +16,7 @@ import com.github.javafaker.Faker;
 public class PostAPIRequest extends BaseTest {
 
 	@Test
-	public void createBooking() throws Exception {
+	public void createBooking() {
 		
 		
 		// Implement the logic to create a booking using a POST request
@@ -27,7 +24,7 @@ public class PostAPIRequest extends BaseTest {
 		
 		//prepare the payload for creating a booking
 		
-		/*JSONObject booking = new JSONObject();
+		JSONObject booking = new JSONObject();
 		JSONObject bookingDates = new JSONObject();
 		 Faker faker = new Faker();
 		 String firstName = faker.name().firstName();
@@ -39,17 +36,15 @@ public class PostAPIRequest extends BaseTest {
 		booking.put("bookingdates", bookingDates);
 	
 		bookingDates.put("checkin", "2023-01-01");
-		bookingDates.put("checkout", "2023-01-02"); */
+		bookingDates.put("checkout", "2023-01-02");
 		
-		 // Lire le fichier JSON
-	    String body = Files.readString(Path.of("src/test/resources/postapirequest.txt"));
+		
 		Response response =
 		RestAssured
 			.given()
 			.contentType(ContentType.JSON)
 			.baseUri("https://restful-booker.herokuapp.com/booking")
-			.body(body)
-				//.body(booking.toString())
+			.body(booking.toString())
 			.when()
 				.post()
 			.then()
@@ -57,10 +52,10 @@ public class PostAPIRequest extends BaseTest {
 				.statusCode(200)
 				.statusLine("HTTP/1.1 200 OK")
 				.header("Content-Type", "application/json; charset=utf-8")
-				.body("booking.firstname",Matchers.equalTo("Jim"))
+				.body("booking.firstname",Matchers.equalTo(firstName))
 				.body("booking.totalprice",Matchers.equalTo(111))
-				.body("booking.bookingdates.checkin",Matchers.equalTo("2018-01-01"))
-				.body("booking.bookingdates.checkout",Matchers.equalTo("2019-01-01"))
+				.body("booking.bookingdates.checkin",Matchers.equalTo("2023-01-01"))
+				.body("booking.bookingdates.checkout",Matchers.equalTo("2023-01-02"))
 				.extract().response();
 		
 				int bookingId  = response.path("bookingid");
@@ -74,7 +69,7 @@ public class PostAPIRequest extends BaseTest {
 				.get("/{id}")
 				.then()
 				.log().all()
-				.body("firstname", Matchers.equalTo("Jim"))
+				.body("firstname", Matchers.equalTo(firstName))
 				.body("lastname", Matchers.equalTo("Brown"))
 				.statusCode(200);
 		

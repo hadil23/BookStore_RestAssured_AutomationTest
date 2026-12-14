@@ -62,6 +62,13 @@
       <version>7.11.0</version>
       <scope>test</scope>
     </dependency>
+    
+    <!-- Source: https://mvnrepository.com/artifact/commons-io/commons-io -->
+    <dependency>
+    <groupId>commons-io</groupId>
+    <artifactId>commons-io</artifactId>
+    <version>2.21.0</version>
+     </dependency>
 
     <!-- OAuth -->
     <dependency>
