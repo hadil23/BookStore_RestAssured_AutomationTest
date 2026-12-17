@@ -1,4 +1,4 @@
-package com.testautomation.apitesting.pojos;
+package com.testautomation.apitesting.tests;
 
 import java.io.File;
 import java.io.IOException;
@@ -15,10 +15,10 @@ import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
-public class PatchApiRequest {
+public class deleteAPIRequest {
 	
 	@Test
-	public void PartialUpdatingBooking() throws IOException {
+	public void DeleteBooking() throws IOException {
 		
 		 String PostAPIRequestBody = FileUtils.readFileToString(new File(FileNameConstants.POST_REQUEST_BODY), StandardCharsets.UTF_8);
 		 String PutAPIRequestBody = FileUtils.readFileToString(new File(FileNameConstants.PUT_REQUEST_BODY), StandardCharsets.UTF_8);
@@ -61,23 +61,19 @@ public class PatchApiRequest {
 	     String token = tokenResponse.jsonPath().getString("token");
 	     System.out.println("Token: " + token);
 	     
-	     //Patch request to update the booking
-	     
-	     RestAssured 
-	     .given()
-	     .contentType(ContentType.JSON)
-	     .baseUri("https://restful-booker.herokuapp.com/booking/" + bookingId)
-	     .header("cookie", "token=" + token)
-	     .body(PatchAPIRequestBody)
-	     .when()
-	     .patch()
-	     .then()
-	     .assertThat()
-	     .statusCode(200)
-	     .body("firstname", Matchers.equalTo("RestAssured"))
-	     .body("lastname", Matchers.equalTo("JAVA"));
 			     
-
+	//delete request to delete the booking
+	RestAssured
+	.given()
+	.contentType(ContentType.JSON)
+	.baseUri("https://restful-booker.herokuapp.com/booking/" + bookingId)
+	.header("cookie", "token=" + token)
+	.when()
+	.delete()
+	.then()
+	.assertThat()
+	.statusCode(201);
+	
 	}
-
+	
 }

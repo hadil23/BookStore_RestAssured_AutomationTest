@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.testautomation.apitesting.tests.PutAPIRequest">
+      <class name="com.testautomation.apitesting.tests.deleteAPIRequest">
         <methods>
-          <include name="updateBooking"/>
+          <include name="DeleteBooking"/>
         </methods>
-      </class> <!-- com.testautomation.apitesting.tests.PutAPIRequest -->
+      </class> <!-- com.testautomation.apitesting.tests.deleteAPIRequest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
