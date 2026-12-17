@@ -23,11 +23,11 @@ public class PostAPIRequestUsingPojos extends BaseTest {
 
 
 	@Test
-	public void createBookingUsingPojos() {
+	public void createBookingUsingPojos() throws IOException {
 		
 		BookingDates bookingdates = new BookingDates("2023-06-01", "2023-06-10");
 		Booking booking =  new Booking("John", "Doe", 150, true, bookingdates);
-		   try {
+		  
 			 String jsonSchema =  FileUtils.readFileToString(new File(FileNameConstants.JSON_SCHEMA), StandardCharsets.UTF_8);
 		
 		
@@ -37,7 +37,7 @@ public class PostAPIRequestUsingPojos extends BaseTest {
 			 System.out.println(RequestBody);
 			 //de - serialize the JSON string back to a Booking object
 			 Booking bookingDetails = objectMapper.readValue(RequestBody, Booking.class);
-			 System.out.println(bookingDetails.getFirstname());
+			 System.out.println(bookingDetails.getFirstname()); 
 			 
 			 Response response =
 			 RestAssured
@@ -68,10 +68,7 @@ public class PostAPIRequestUsingPojos extends BaseTest {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
-		   } catch (IOException e) {
-				// TODO Auto-generated catch block
-				e.printStackTrace();
-			}
+		  
 		
 	}
 

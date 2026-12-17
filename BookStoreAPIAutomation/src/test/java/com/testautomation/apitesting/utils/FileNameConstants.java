@@ -4,7 +4,10 @@ public class FileNameConstants {
 	
 	   public static final String BASE_PATH ="./src/test/resources/";
 	   public static final String POST_REQUEST_BODY = BASE_PATH + "postapirequest.txt";
-	   public static final String JSON_SCHEMA = BASE_PATH + "postapirequest.txt";
+	   public static final String JSON_SCHEMA = BASE_PATH + "expectedjsonschema.txt";
+	   public  static final String PUT_REQUEST_BODY = BASE_PATH + "putapirequestbody.txt";
+	   public static final String TOKEN_REQUEST_BODY = BASE_PATH + "tokenapirequestbody.txt";
+	   public static final String PATCH_REQUEST_BODY = BASE_PATH + "patchapirequestbody.txt";
 			   
 
 }

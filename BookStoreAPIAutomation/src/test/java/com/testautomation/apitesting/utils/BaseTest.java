@@ -5,10 +5,10 @@ import org.testng.annotations.BeforeMethod;
 
 public class BaseTest {
 	
-	@BeforeMethod
+	/*@BeforeMethod
 	public void BeforeMethod() {
 	
 		RestAssured.enableLoggingOfRequestAndResponseIfValidationFails();
-	}
+	}*/
 
 }
