@@ -2,16 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-17T10:52:35 WAT" name="Default suite" finished-at="2026-12-17T10:52:38 WAT" duration-ms="3362">
+  <suite started-at="2026-12-17T11:46:03 WAT" name="Default suite" finished-at="2026-12-17T11:46:06 WAT" duration-ms="3256">
     <groups>
     </groups>
-    <test started-at="2026-12-17T10:52:35 WAT" name="Default test" finished-at="2026-12-17T10:52:38 WAT" duration-ms="3362">
-      <class name="com.testautomation.apitesting.tests.deleteAPIRequest">
-        <test-method signature="DeleteBooking()[pri:0, instance:com.testautomation.apitesting.tests.deleteAPIRequest@128d2484]" started-at="2026-12-17T10:52:35 WAT" name="DeleteBooking" finished-at="2026-12-17T10:52:38 WAT" duration-ms="3326" status="PASS">
+    <test started-at="2026-12-17T11:46:03 WAT" name="Default test" finished-at="2026-12-17T11:46:06 WAT" duration-ms="3256">
+      <class name="com.testautomation.apitesting.tests.PutAPIRequest">
+        <test-method is-config="true" signature="SetUp()[pri:0, instance:com.testautomation.apitesting.tests.PutAPIRequest@77888435]" started-at="2026-12-17T11:46:03 WAT" name="SetUp" finished-at="2026-12-17T11:46:05 WAT" duration-ms="2763" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- DeleteBooking -->
-      </class> <!-- com.testautomation.apitesting.tests.deleteAPIRequest -->
+        </test-method> <!-- SetUp -->
+        <test-method signature="updateBooking()[pri:0, instance:com.testautomation.apitesting.tests.PutAPIRequest@77888435]" started-at="2026-12-17T11:46:05 WAT" name="updateBooking" finished-at="2026-12-17T11:46:06 WAT" duration-ms="459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBooking -->
+      </class> <!-- com.testautomation.apitesting.tests.PutAPIRequest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
